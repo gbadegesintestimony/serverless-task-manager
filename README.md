@@ -54,13 +54,6 @@ go build -tags lambda.norpc -o bootstrap .
 
 Deploy ZIP to existing `aws02-task-manager-api` Lambda (`provided.al2023`, ARM64). Set `TASKS_TABLE=aws02-tasks` and attach only table-specific DynamoDB permissions plus CloudWatch logging. Configure API Gateway HTTP API routes using Lambda proxy payload 2.0.
 
-## Final checks and documentation
-
-- Follow [Phase 5–6 walkthrough](docs/PHASES-5-6.md)
-- Record actual results in [Test results](docs/TEST-RESULTS.md)
-- Record real and simulated incidents separately in [Troubleshooting](docs/TROUBLESHOOTING.md)
-- Test your endpoints using [PowerShell verification script](scripts/Test-TaskApi.ps1)
-- Redact screenshots and place in `evidence/`
 
 ## Security and limitations
 
