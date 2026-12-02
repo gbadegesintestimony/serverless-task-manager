@@ -61,7 +61,7 @@ Deploy ZIP to existing `aws02-task-manager-api` Lambda (`provided.al2023`, ARM64
 
 ## Costs and cleanup
 
-Inspect AWS Budgets/Cost Explorer. Review API Gateway, Lambda, DynamoDB and CloudWatch spending. When finished, delete the HTTP API, Lambda function, DynamoDB table, dedicated CloudWatch log groups, and any lab-only IAM role/policy. Keep shared roles, logs and resources. See [walkthrough](docs/PHASES-5-6.md).
+Inspect AWS Budgets/Cost Explorer. Review API Gateway, Lambda, DynamoDB and CloudWatch spending. When finished, delete the HTTP API, Lambda function, DynamoDB table, dedicated CloudWatch log groups, and any lab-only IAM role/policy. Keep shared roles, logs and resources.
 
 ## What I learned
 
